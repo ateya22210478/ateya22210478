@@ -1,0 +1,132 @@
+/* =========================================================
+   Ateya Akrawi | Custom Portfolio Style
+   INFO1005 Website Design Assessment - 2025
+   Author: Ateya Akrawi
+   Theme: Luxury Minimalist | Nude, Beige, Gold
+   ========================================================= */
+
+/* ===== GLOBAL SETTINGS ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #000;
+  background-color: #fffaf3; /* soft beige tone */
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #fff8ee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #b8860b !important; /* gold hover */
+}
+
+.text-gold {
+  color: #b8860b;
+}
+
+/* ===== BUTTONS ===== */
+.btn-dark {
+  background-color: #000;
+  border: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+  background-color: #b8860b;
+  color: #fff;
+}
+
+/* ===== LANDING CONTENT ===== */
+.landing-content {
+  background: linear-gradient(to bottom, #fffaf3, #f7f3e9);
+  text-align: center;
+  padding: 80px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Background image behind name */
+.landing-content .name-bg-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;  /* adjust as needed */
+  height: 250px; /* adjust as needed */
+  background-image: url('images/your-image.jpg'); /* replace with your image */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  z-index: 0;
+  border-radius: 20px;
+}
+
+/* Ensure text sits above the background */
+.landing-content h1,
+.landing-content h2,
+.landing-content p,
+.landing-content a {
+  position: relative;
+  z-index: 1;
+}
+
+h1.intro {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+h2.typewrite {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  margin-top: 15px;
+  color: #b8860b;
+}
+
+p.lead {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width: 768px) {
+  h1.intro {
+    font-size: 2.3rem;
+  }
+
+  h2.typewrite {
+    font-size: 1.3rem;
+  }
+
+  p.lead {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  .landing-content .name-bg-image {
+    width: 300px;
+    height: 150px;
+  }
+}
